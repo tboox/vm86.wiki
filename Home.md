@@ -1,4 +1,3 @@
-# The x86 Script Instruction Virtual Machine
 
 <p>
 <div align="center">
